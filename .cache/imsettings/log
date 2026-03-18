@@ -1,0 +1,52 @@
+[ 1773799571.377480]: IMSettings-Daemon[2403]: INFO: Starting imsettings-daemon...
+[ 1773799571.377580]: IMSettings-Daemon[2403]: INFO:   [HOME=/home/CentOS/.config/imsettings]
+[ 1773799571.377602]: IMSettings-Daemon[2403]: INFO:   [XINPUTRCDIR=/etc/X11/xinit/]
+[ 1773799571.377621]: IMSettings-Daemon[2403]: INFO:   [XINPUTDIR=/etc/X11/xinit/xinput.d/]
+
+[ 1773799571.377639]: IMSettings-Daemon[2403]: INFO:   [MODULEDIR=/usr/lib64/imsettings]
+
+[ 1773799571.377658]: IMSettings-Daemon[2403]: INFO:   [MODULES=gsettings, qt]
+
+
+[ 1773799571.381230]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.460882]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.509533]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.518854]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.531594]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.538570]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+imsettings information
+==========================
+XINPUTRC: N/A
+Is DBus enabled: yes
+Is imsettings enabled: yes
+Is GTK+ supported: 
+[ 1773799571.570576]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.578194]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.585881]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.595426]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+yes
+Is Qt supported: 
+[ 1773799571.604284]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+
+[ 1773799571.612251]: IMSettings-Qt backend[2403]: WARNING **: Unable to read the Qt config file: No such file or directory
+yes
+DESKTOP: gnome-classic
+GUESS_DESKTOP: $GDMSESSION
+DISABLE_IMSETTINGS: 
+IMSETTINGS_DISABLE_DESKTOP_CHECK: 
+DBUS_SESSION_BUS_ADDRESS: unix:abstract=/tmp/dbus-Go5ZRilx7b,guid=d0b09be1f308dcd728b9778069ba0893
+GTK_IM_MODULE: 
+QT_IM_MODULE: 
+XMODIFIERS: 
+IMSETTINGS_MODULE: none
+IMSETTINGS_INTEGRATE_DESKTOP: yes
+
+org.gnome.SettingsDaemon.Keyboard.desktop exists. imsettings is going to be disabled.
